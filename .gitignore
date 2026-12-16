@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Audio / Video
+*.wav
+*.mp3
+*.mov
+*.mp4
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
